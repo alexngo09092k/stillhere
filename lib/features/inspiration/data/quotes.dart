@@ -104,6 +104,30 @@ class InspirationQuotes {
       textTh: 'พอสำหรับวันนี้ก็พอแล้ว',
       textZh: '今天够了，就是够了。',
     ),
+    Quote.bi(
+      textVi: 'Bạn không phải chứng minh gì cả để được tồn tại.',
+      textEn: 'You do not have to prove anything to exist.',
+      textTh: 'คุณไม่ต้องพิสูจน์อะไรเพื่อมีอยู่',
+      textZh: '你不必证明什么才有资格存在。',
+    ),
+    Quote.bi(
+      textVi: 'Sự hiện diện của bạn đã là một món quà.',
+      textEn: 'Your presence is already a gift.',
+      textTh: 'การมีอยู่ของคุณก็เป็นของขวัญแล้ว',
+      textZh: '你的存在本身就是一份礼物。',
+    ),
+    Quote.bi(
+      textVi: 'Không sao nếu hôm nay chỉ cần sống sót qua ngày.',
+      textEn: 'It is okay if today is only about getting through.',
+      textTh: 'ไม่เป็นไรถ้าวันนี้แค่ผ่านไปให้ได้',
+      textZh: '如果今天只是撑过去，也没关系。',
+    ),
+    Quote.bi(
+      textVi: 'Bạn đang xây dựng mối quan hệ tốt hơn với chính mình.',
+      textEn: 'You are building a kinder relationship with yourself.',
+      textTh: 'คุณกำลังสร้างความสัมพันธ์ที่ดีขึ้นกับตัวเอง',
+      textZh: '你在与自己建立更友善的关系。',
+    ),
   ];
 
   static final List<Quote> ok = [
@@ -130,6 +154,18 @@ class InspirationQuotes {
       textEn: 'Okay is also a feeling worth recording.',
       textTh: '“โอเค” ก็เป็นความรู้สึกที่ควรบันทึก',
       textZh: '“还好”也是值得记录的心情。',
+    ),
+    Quote.bi(
+      textVi: 'Giữ lấy khoảnh khắc êm này một chút.',
+      textEn: 'Hold this quieter moment a little longer.',
+      textTh: 'อยู่กับช่วงสงบนี้สักหน่อย',
+      textZh: '多停留一会儿这份安静。',
+    ),
+    Quote.bi(
+      textVi: 'Hôm nay không cần thêm gì. Chỉ cần ở lại với điều đang ổn.',
+      textEn: 'Nothing more is required today. Stay with what is already okay.',
+      textTh: 'วันนี้ไม่ต้องเพิ่มอะไร อยู่กับสิ่งที่โอเคอยู่แล้ว',
+      textZh: '今天不必再加什么。待在已经还好的地方。',
     ),
   ];
 
@@ -158,6 +194,18 @@ class InspirationQuotes {
       textTh: 'การได้ถูกฟังคือความต้องการ ไม่ใช่การขอร้อง',
       textZh: '被听见是一种需要，不是求来的恩惠。',
     ),
+    Quote.bi(
+      textVi: 'Cảm xúc nặng cũng được phép có mặt.',
+      textEn: 'Heavy feelings are allowed to be here too.',
+      textTh: 'ความรู้สึกหนักก็มีสิทธิ์อยู่ตรงนี้',
+      textZh: '沉重的情绪也有权利在这里。',
+    ),
+    Quote.bi(
+      textVi: 'Bạn không phải giải thích mọi thứ để được hiểu.',
+      textEn: 'You do not owe a full explanation to be understood.',
+      textTh: 'คุณไม่ต้องอธิบายทุกอย่างเพื่อให้ถูกเข้าใจ',
+      textZh: '你不必把一切说清楚才值得被理解。',
+    ),
   ];
 
   static final List<Quote> selfCare = [
@@ -184,6 +232,24 @@ class InspirationQuotes {
       textEn: 'Five minutes of care still matter.',
       textTh: 'ห้านาทีแห่งการดูแลก็ยังสำคัญ',
       textZh: '五分钟的照顾，仍然有意义。',
+    ),
+    Quote.bi(
+      textVi: 'Chọn nghỉ cũng là một quyết định mạnh mẽ.',
+      textEn: 'Choosing rest is also a strong decision.',
+      textTh: 'การเลือกพักก็เป็นการตัดสินใจที่แข็งแรง',
+      textZh: '选择休息，也是一种有力量的决定。',
+    ),
+    Quote.bi(
+      textVi: 'Bạn không cần hoàn thành checklist để được nghỉ.',
+      textEn: 'You do not need a finished checklist to rest.',
+      textTh: 'คุณไม่ต้องทำรายการให้เสร็จก่อนพัก',
+      textZh: '不必把清单做完才有资格休息。',
+    ),
+    Quote.bi(
+      textVi: 'Một phiên thở ngắn vẫn là chăm sóc thật.',
+      textEn: 'A short breathing session is still real care.',
+      textTh: 'ช่วงหายใจสั้น ๆ ก็คือการดูแลจริง',
+      textZh: '一段短短的呼吸练习，也是真正的照顾。',
     ),
   ];
 

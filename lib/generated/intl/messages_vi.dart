@@ -52,10 +52,22 @@ class MessageLookup extends MessageLookupByLibrary {
             "Hoàn thành check-in đầu tiên"),
         "achievementFirstCheckinTitle":
             MessageLookupByLibrary.simpleMessage("Bắt đầu hành trình"),
+        "achievementGuidedRegularDesc": MessageLookupByLibrary.simpleMessage(
+            "Hoàn thành 5 phiên hướng dẫn"),
+        "achievementGuidedRegularTitle":
+            MessageLookupByLibrary.simpleMessage("Luyện tập đều"),
+        "achievementGuidedStarterDesc": MessageLookupByLibrary.simpleMessage(
+            "Hoàn thành 1 phiên tự chăm sóc có hướng dẫn"),
+        "achievementGuidedStarterTitle":
+            MessageLookupByLibrary.simpleMessage("Phiên hướng dẫn đầu"),
         "achievementNoteWriterDesc": MessageLookupByLibrary.simpleMessage(
             "Viết note trong 5 lần check-in"),
         "achievementNoteWriterTitle":
             MessageLookupByLibrary.simpleMessage("Người viết"),
+        "achievementPromptUserDesc":
+            MessageLookupByLibrary.simpleMessage("Dùng gợi ý nhật ký 3 lần"),
+        "achievementPromptUserTitle":
+            MessageLookupByLibrary.simpleMessage("Người phản chiếu"),
         "achievementSelfCareFriendDesc": MessageLookupByLibrary.simpleMessage(
             "Chọn “Cần tự chăm sóc” 3 lần"),
         "achievementSelfCareFriendTitle":
@@ -88,6 +100,11 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("Tổng 30 ngày đã check-in"),
         "achievementTotal30Title":
             MessageLookupByLibrary.simpleMessage("30 ngày quan tâm"),
+        "achievementVarietyDesc": MessageLookupByLibrary.simpleMessage(
+            "Check-in với cả ba loại cảm xúc"),
+        "achievementVarietyTitle":
+            MessageLookupByLibrary.simpleMessage("Nhiều sắc thái"),
+        "achievementsSection": MessageLookupByLibrary.simpleMessage("Cột mốc"),
         "activityTagsPrompt": MessageLookupByLibrary.simpleMessage(
             "Hôm nay liên quan đến… (tuỳ chọn)"),
         "adFreeExperience":
@@ -114,6 +131,10 @@ class MessageLookup extends MessageLookupByLibrary {
         "breathingGroundingTitle":
             MessageLookupByLibrary.simpleMessage("Bài tập thở & grounding"),
         "cancel": MessageLookupByLibrary.simpleMessage("Hủy"),
+        "careLibrarySubtitle": MessageLookupByLibrary.simpleMessage(
+            "Bài tập có đồng hồ — thở, grounding và chăm sóc nhẹ"),
+        "careLibraryTitle":
+            MessageLookupByLibrary.simpleMessage("Thư viện tự chăm sóc"),
         "careSubtitle": MessageLookupByLibrary.simpleMessage(
             "Bài tập, ý tưởng dịu dàng và cột mốc của bạn"),
         "careTitle": MessageLookupByLibrary.simpleMessage("Chăm sóc"),
@@ -189,6 +210,8 @@ class MessageLookup extends MessageLookupByLibrary {
             "Hôm nay bạn cảm thấy thế nào?"),
         "iapUnavailable": MessageLookupByLibrary.simpleMessage(
             "Mua hàng trong ứng dụng tạm thời chưa khả dụng."),
+        "inspirationSection":
+            MessageLookupByLibrary.simpleMessage("Một dòng cho hôm nay"),
         "journalSubtitle": MessageLookupByLibrary.simpleMessage(
             "Những ngày của bạn, những cảm xúc thật."),
         "labelDays": MessageLookupByLibrary.simpleMessage("Ngày"),
@@ -267,24 +290,42 @@ class MessageLookup extends MessageLookupByLibrary {
             "Ai hoặc điều gì khiến bạn bớt cô đơn?"),
         "promptGeneral5": MessageLookupByLibrary.simpleMessage(
             "“Đủ rồi” lúc này trông như thế nào?"),
+        "promptGeneral6": MessageLookupByLibrary.simpleMessage(
+            "Hôm nay bạn muốn cảm ơn bản thân vì điều gì?"),
+        "promptGeneral7": MessageLookupByLibrary.simpleMessage(
+            "Bạn đã xuất hiện vì chính mình ở đâu, dù chỉ một chút?"),
+        "promptGeneral8": MessageLookupByLibrary.simpleMessage(
+            "Điều gì có thể để đến ngày mai?"),
         "promptOk1": MessageLookupByLibrary.simpleMessage(
             "Điều gì đang nâng đỡ sự bình yên này?"),
         "promptOk2": MessageLookupByLibrary.simpleMessage(
             "Kể một chiến thắng nhỏ bạn suýt bỏ qua."),
         "promptOk3": MessageLookupByLibrary.simpleMessage(
             "Làm sao giữ năng lượng này cho ngày mai?"),
+        "promptOk4": MessageLookupByLibrary.simpleMessage(
+            "Điều gì đã giúp cảm giác ổn này đến?"),
+        "promptOk5": MessageLookupByLibrary.simpleMessage(
+            "Làm sao mời thêm chút bình yên này sau?"),
         "promptSelfCare1": MessageLookupByLibrary.simpleMessage(
             "Trong một giờ tới, điều gì sẽ là quan tâm bản thân?"),
         "promptSelfCare2": MessageLookupByLibrary.simpleMessage(
             "Chỗ nào bạn có thể yêu cầu ít hơn ở chính mình hôm nay?"),
         "promptSelfCare3": MessageLookupByLibrary.simpleMessage(
             "Ranh giới nào sẽ giúp bạn được nghỉ?"),
+        "promptSelfCare4": MessageLookupByLibrary.simpleMessage(
+            "Cơ thể đang xin một điều tử tế nào?"),
+        "promptSelfCare5": MessageLookupByLibrary.simpleMessage(
+            "Bài hướng dẫn nào có thể giúp trong năm phút?"),
         "promptShare1": MessageLookupByLibrary.simpleMessage(
             "Nếu một người bạn cảm thấy vậy, bạn sẽ nói gì?"),
         "promptShare2": MessageLookupByLibrary.simpleMessage(
             "Phần nào của hôm nay cần thêm chút khoảng trống?"),
         "promptShare3": MessageLookupByLibrary.simpleMessage(
             "Cảm xúc nào đang muốn được gọi tên?"),
+        "promptShare4": MessageLookupByLibrary.simpleMessage(
+            "Nếu cảm xúc này là màu hoặc thời tiết, nó là gì?"),
+        "promptShare5": MessageLookupByLibrary.simpleMessage(
+            "Phần này trong bạn cần gì nhất lúc này?"),
         "purchaseFailed": m5,
         "purchaseIncomplete": MessageLookupByLibrary.simpleMessage(
             "Giao dịch chưa hoàn tất. Thử lại hoặc khôi phục mua hàng."),

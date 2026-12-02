@@ -8,6 +8,7 @@ import 'package:still_here/features/checkin/data/checkin_service.dart';
 import 'package:still_here/features/checkin/presentation/checkin_success_page.dart';
 import 'package:still_here/shared/models/check_in.dart';
 import 'package:still_here/shared/models/activity_tag.dart';
+import 'package:still_here/core/database/local_storage.dart';
 import 'package:still_here/features/checkin/data/journal_prompts.dart';
 import 'package:still_here/widgets/still/still_widgets.dart';
 
@@ -219,6 +220,7 @@ class _CheckInPageState extends State<CheckInPage> {
                           _noteController.selection = TextSelection.collapsed(
                             offset: _noteController.text.length,
                           );
+                          LocalStorage.instance.incrementPromptUseCount();
                           setState(() {});
                         },
                         child: Container(

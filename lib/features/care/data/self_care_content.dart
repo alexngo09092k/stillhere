@@ -213,6 +213,60 @@ class SelfCareContent {
         ),
       ],
     ),
+    idea(
+      emoji: '🌊',
+      minutes: 4,
+      enTitle: 'Physiological sigh',
+      viTitle: 'Thở thở đôi (Physiological sigh)',
+      thTitle: 'หายใจถอนใจเชิงสรีร',
+      zhTitle: '生理性叹息呼吸',
+      enBody:
+          'Two short inhales through the nose, one long exhale. Fast calm for the nervous system.',
+      viBody:
+          'Hai nhịp hít ngắn qua mũi, một nhịp thở dài. Giúp dịu hệ thần kinh nhanh.',
+      thBody: 'หายใจเข้าสั้นสองครั้งทางจมูก แล้วหายใจออกยาว ช่วยสงบเร็ว',
+      zhBody: '鼻吸两次短吸，再长呼一次。快速安抚神经系统。',
+      steps: [
+        step(
+          6,
+          'Sit or stand. Soften the jaw.',
+          'Ngồi hoặc đứng. Thả lỏng hàm.',
+          'นั่งหรือยืน ผ่อนกราม',
+          '坐下或站立，放松下颌。',
+        ),
+        step(
+          3,
+          'Inhale through the nose…',
+          'Hít qua mũi…',
+          'หายใจเข้าทางจมูก…',
+          '用鼻子吸气…',
+        ),
+        step(
+          2,
+          '…then a second short top-up inhale.',
+          '…rồi hít thêm một nhịp ngắn nữa.',
+          '…แล้วดูดสั้นอีกนิด',
+          '…再补吸一小口。',
+        ),
+        step(
+          8,
+          'Long slow exhale through the mouth.',
+          'Thở ra dài và chậm qua miệng.',
+          'หายใจออกยาวช้าทางปาก',
+          '用嘴缓慢长呼。',
+        ),
+        step(3, 'Inhale…', 'Hít…', 'เข้า…', '吸…'),
+        step(2, 'Top-up inhale…', 'Hít thêm…', 'ดูดอีกนิด…', '再补吸…'),
+        step(8, 'Long exhale…', 'Thở dài…', 'ออกยาว…', '长呼…'),
+        step(
+          10,
+          'Notice any shift. Two rounds is already useful.',
+          'Cảm nhận thay đổi. Hai vòng cũng đã hữu ích.',
+          'สังเกตการเปลี่ยนแปลง สองรอบก็พอมีผล',
+          '感受变化。两轮已经有用。',
+        ),
+      ],
+    ),
   ];
 
   // ---- Guided grounding ----
@@ -314,6 +368,115 @@ class SelfCareContent {
           'Cảm ơn cơ thể đã nâng đỡ bạn hôm nay.',
           'ขอบคุณร่างกายที่พยุงคุณวันนี้',
           '感谢身体今天支撑着你。',
+        ),
+      ],
+    ),
+    idea(
+      emoji: '🧠',
+      minutes: 5,
+      enTitle: 'Name the feeling',
+      viTitle: 'Đặt tên cảm xúc',
+      thTitle: 'ตั้งชื่อความรู้สึก',
+      zhTitle: '给情绪命名',
+      enBody:
+          'Slowly label what is present. Naming reduces intensity without forcing change.',
+      viBody:
+          'Từ từ gọi tên điều đang có. Đặt tên giúp giảm cường độ mà không ép phải thay đổi.',
+      thBody: 'ค่อย ๆ ตั้งชื่อสิ่งที่มี การตั้งชื่อช่วยลดความเข้มโดยไม่บังคับให้เปลี่ยน',
+      zhBody: '慢慢为当下情绪命名。命名能降低强度，而不强求改变。',
+      steps: [
+        step(
+          8,
+          'Pause. Soften the face and shoulders.',
+          'Dừng lại. Thả lỏng mặt và vai.',
+          'หยุด ผ่อนใบหน้าและไหล่',
+          '停一下，放松面部和肩膀。',
+        ),
+        step(
+          15,
+          'Ask: What am I feeling right now? One word is enough.',
+          'Hỏi: Mình đang cảm thấy gì? Một từ là đủ.',
+          'ถาม: ตอนนี้ฉันรู้สึกอะไร? คำเดียวก็พอ',
+          '问自己：我现在感觉到什么？一个词就够。',
+        ),
+        step(
+          12,
+          'Where do you feel it in the body? Chest, belly, throat…',
+          'Cảm thấy ở đâu trên cơ thể? Ngực, bụng, họng…',
+          'รู้สึกที่ไหนในร่างกาย? อก ท้อง คอ…',
+          '身体哪里有感觉？胸口、腹部、喉咙…',
+        ),
+        step(
+          12,
+          'Say silently: “This is [feeling], and I can stay with it.”',
+          'Thầm nói: “Đây là [cảm xúc], và mình có thể ở cùng nó.”',
+          'พูดในใจ: “นี่คือ [ความรู้สึก] และฉันอยู่กับมันได้”',
+          '在心里说：“这是[情绪]，我可以待在它旁边。”',
+        ),
+        step(
+          10,
+          'No need to fix it. Noticing is already care.',
+          'Không cần sửa. Chỉ cần nhận ra cũng đã là chăm sóc.',
+          'ไม่ต้องแก้ การสังเกตก็คือการดูแลแล้ว',
+          '不必立刻修好。觉察本身就是照顾。',
+        ),
+      ],
+    ),
+    idea(
+      emoji: '🧘',
+      minutes: 6,
+      enTitle: 'Mini body scan',
+      viTitle: 'Quét cơ thể ngắn',
+      thTitle: 'สแกนร่างกายสั้น',
+      zhTitle: '迷你身体扫描',
+      enBody:
+          'Travel attention from head to feet. Soft awareness, no fixing.',
+      viBody:
+          'Đưa sự chú ý từ đầu xuống chân. Chỉ nhận biết nhẹ, không sửa.',
+      thBody: 'พาความสนใจจากหัวถึงเท้า รับรู้อย่างอ่อนโยน ไม่ต้องแก้',
+      zhBody: '将注意力从头到脚扫过。柔软觉察，不必修正。',
+      steps: [
+        step(
+          8,
+          'Sit or lie down. Close eyes if comfortable.',
+          'Ngồi hoặc nằm. Nhắm mắt nếu thấy dễ chịu.',
+          'นั่งหรือนอน หลับตาถ้านุ่มนวล',
+          '坐或躺下。如果舒服可以闭眼。',
+        ),
+        step(
+          12,
+          'Notice the forehead, eyes, jaw. Let them soften.',
+          'Chú ý trán, mắt, hàm. Để chúng mềm lại.',
+          'สังเกตหน้าผาก ตา กราม ให้ผ่อน',
+          '感受前额、眼睛、下颌，让它们放松。',
+        ),
+        step(
+          12,
+          'Shoulders, arms, hands. Heavy and warm is fine.',
+          'Vai, tay, bàn tay. Nặng và ấm cũng được.',
+          'ไหล่ แขน มือ หนักและอุ่นก็ได้',
+          '肩膀、手臂、双手。沉重温暖都可以。',
+        ),
+        step(
+          12,
+          'Chest and belly. Feel the breath move.',
+          'Ngực và bụng. Cảm nhận hơi thở di chuyển.',
+          'อกและท้อง รู้สึกลมหายใจเคลื่อน',
+          '胸口与腹部，感受呼吸的移动。',
+        ),
+        step(
+          12,
+          'Hips, legs, feet. Thank the ground under you.',
+          'Hông, chân, bàn chân. Cảm ơn mặt đất dưới bạn.',
+          'สะโพก ขา เท้า ขอบคุณพื้นใต้คุณ',
+          '髋、腿、脚。感谢身下的地面。',
+        ),
+        step(
+          10,
+          'Whole body at once. You are here.',
+          'Toàn bộ cơ thể cùng lúc. Bạn đang ở đây.',
+          'ทั้งร่างพร้อมกัน คุณอยู่ที่นี่',
+          '同时感受整个身体。你在这里。',
         ),
       ],
     ),
@@ -427,23 +590,167 @@ class SelfCareContent {
         ),
       ],
     ),
+    idea(
+      emoji: '🌿',
+      minutes: 4,
+      enTitle: 'Three good things',
+      viTitle: 'Ba điều tốt',
+      thTitle: 'สามสิ่งดี',
+      zhTitle: '三件好事',
+      enBody:
+          'Name three small things that went okay. Gratitude without pressure.',
+      viBody:
+          'Kể ba điều nhỏ đã ổn. Lòng biết ơn không áp lực.',
+      thBody: 'บอกสามสิ่งเล็ก ๆ ที่โอเค ความกตัญญูแบบไม่กดดัน',
+      zhBody: '说出三件还不错的小事。不带压力的感恩。',
+      steps: [
+        step(
+          6,
+          'Take one easy breath.',
+          'Thở một hơi nhẹ.',
+          'หายใจเบาหนึ่งครั้ง',
+          '轻松吸一口气。',
+        ),
+        step(
+          15,
+          'First thing: something tiny that helped today.',
+          'Điều thứ nhất: điều nhỏ đã giúp hôm nay.',
+          'ข้อแรก: สิ่งเล็ก ๆ ที่ช่วยวันนี้',
+          '第一件：今天帮到你的一件小事。',
+        ),
+        step(
+          15,
+          'Second: a person, place, or moment.',
+          'Điều thứ hai: một người, nơi chốn, hoặc khoảnh khắc.',
+          'ข้อสอง: คน สถานที่ หรือช่วงเวลา',
+          '第二件：一个人、地方或瞬间。',
+        ),
+        step(
+          15,
+          'Third: something about yourself you can appreciate.',
+          'Điều thứ ba: điều về bản thân bạn có thể trân trọng.',
+          'ข้อสาม: เรื่องเกี่ยวกับตัวเองที่ชื่นชมได้',
+          '第三件：关于自己、值得欣赏的一点。',
+        ),
+        step(
+          10,
+          'Hold them lightly. You do not need more.',
+          'Giữ nhẹ những điều đó. Không cần thêm.',
+          'ถือเบา ๆ ไม่ต้องมีมากกว่านี้',
+          '轻轻握着它们。不必再多。',
+        ),
+      ],
+    ),
+    idea(
+      emoji: '✍️',
+      minutes: 3,
+      enTitle: 'One-line release',
+      viTitle: 'Viết một dòng để buông',
+      thTitle: 'เขียนหนึ่งบรรทัดเพื่อปล่อย',
+      zhTitle: '一行字放下',
+      enBody:
+          'Write or think one honest line, then set it down. No editing.',
+      viBody:
+          'Viết hoặc nghĩ một câu thật, rồi đặt xuống. Không sửa.',
+      thBody: 'เขียนหรือคิดหนึ่งประโยคจริง แล้ววางลง ไม่แก้',
+      zhBody: '写或想一句真实的话，然后放下。不必修改。',
+      steps: [
+        step(
+          5,
+          'Open a note or just use your mind.',
+          'Mở ghi chú hoặc chỉ dùng trong đầu.',
+          'เปิดโน้ตหรือใช้ในใจก็ได้',
+          '打开笔记，或只用脑子想。',
+        ),
+        step(
+          20,
+          'One line: what needs to be said, even imperfectly.',
+          'Một dòng: điều cần được nói, dù chưa hoàn hảo.',
+          'หนึ่งบรรทัด: สิ่งที่ต้องพูด แม้ไม่สมบูรณ์',
+          '一行：需要说出的话，即使不完美。',
+        ),
+        step(
+          12,
+          'Read it once. Then close the note. That is enough.',
+          'Đọc một lần. Rồi đóng lại. Thế là đủ.',
+          'อ่านครั้งเดียว แล้วปิด พอแล้ว',
+          '读一遍，然后合上。已经够了。',
+        ),
+      ],
+    ),
+    idea(
+      emoji: '🚶',
+      minutes: 5,
+      enTitle: 'Mindful steps',
+      viTitle: 'Bước chân có ý thức',
+      thTitle: 'ก้าวอย่างมีสติ',
+      zhTitle: '正念步伐',
+      enBody:
+          'A short walk or pacing with attention on the feet. Move without rushing.',
+      viBody:
+          'Đi bộ ngắn hoặc bước tại chỗ, chú ý vào bàn chân. Không vội.',
+      thBody: 'เดินสั้นหรือเดินอยู่กับที่ สังเกตเท้า ไม่รีบ',
+      zhBody: '短途行走或原地踱步，把注意放在脚上。不赶。',
+      steps: [
+        step(
+          6,
+          'Stand. Feel both feet on the ground.',
+          'Đứng. Cảm nhận hai bàn chân trên đất.',
+          'ยืน รู้สึกเท้าทั้งสองบนพื้น',
+          '站好，感受双脚踩在地上。',
+        ),
+        step(
+          20,
+          'Take slow steps. Notice heel, then sole, then toe.',
+          'Bước chậm. Chú ý gót, rồi lòng bàn chân, rồi mũi.',
+          'ก้าวช้า ๆ สังเกตส้น ฝ่าเท้า ปลายเท้า',
+          '慢步走。注意脚跟、脚掌、脚尖。',
+        ),
+        step(
+          20,
+          'If the mind wanders, return to the next step.',
+          'Nếu tâm trí lang thang, quay lại bước tiếp theo.',
+          'ถ้าใจลอย กลับมาก้าวถัดไป',
+          '如果思绪飘走，回到下一步。',
+        ),
+        step(
+          10,
+          'Stop. One breath. You moved with care.',
+          'Dừng. Một hơi thở. Bạn đã bước một cách tử tế.',
+          'หยุด หายใจหนึ่งครั้ง คุณก้าวอย่างใส่ใจ',
+          '停下。呼吸一次。你带着照顾在移动。',
+        ),
+      ],
+    ),
   ];
 
   static List<SelfCareIdea> get allGuided => [
-    ...breathing,
-    ...grounding,
-    ...gentle,
-  ];
+        ...breathing,
+        ...grounding,
+        ...gentle,
+      ];
 
   /// Suggestions tuned to today's mood (if any).
   static List<SelfCareIdea> forStatus(CheckInStatus? status) {
     switch (status) {
       case CheckInStatus.ok:
-        return [...gentle.take(2), breathing.first];
+        return [
+          gentle.firstWhere((e) => e.emoji == '🌿', orElse: () => gentle.first),
+          gentle.firstWhere((e) => e.emoji == '💧', orElse: () => gentle[1]),
+          breathing.first,
+        ];
       case CheckInStatus.share:
-        return [grounding.first, gentle.first, breathing.first];
+        return [
+          grounding.firstWhere((e) => e.emoji == '🧠', orElse: () => grounding.first),
+          grounding.first,
+          gentle.firstWhere((e) => e.emoji == '🤲', orElse: () => gentle.last),
+        ];
       case CheckInStatus.selfCare:
-        return [breathing.first, grounding.first, gentle.last];
+        return [
+          breathing.first,
+          grounding.firstWhere((e) => e.emoji == '🧘', orElse: () => grounding.last),
+          gentle.firstWhere((e) => e.emoji == '🚶', orElse: () => gentle.first),
+        ];
       case null:
         return [breathing.first, grounding.first, gentle.first];
     }

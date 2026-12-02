@@ -52,10 +52,22 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("ทำเช็คอินครั้งแรกให้สำเร็จ"),
         "achievementFirstCheckinTitle":
             MessageLookupByLibrary.simpleMessage("เริ่มต้นการเดินทาง"),
+        "achievementGuidedRegularDesc": MessageLookupByLibrary.simpleMessage(
+            "ทำเซสชันแบบมีคำแนะนำ 5 ครั้ง"),
+        "achievementGuidedRegularTitle":
+            MessageLookupByLibrary.simpleMessage("ฝึกสม่ำเสมอ"),
+        "achievementGuidedStarterDesc": MessageLookupByLibrary.simpleMessage(
+            "ทำเซสชันดูแลตัวเองแบบมีคำแนะนำ 1 ครั้ง"),
+        "achievementGuidedStarterTitle":
+            MessageLookupByLibrary.simpleMessage("เซสชันแรก"),
         "achievementNoteWriterDesc":
             MessageLookupByLibrary.simpleMessage("เขียนโน้ตในเช็คอิน 5 ครั้ง"),
         "achievementNoteWriterTitle":
             MessageLookupByLibrary.simpleMessage("นักเขียน"),
+        "achievementPromptUserDesc":
+            MessageLookupByLibrary.simpleMessage("ใช้คำถามบันทึก 3 ครั้ง"),
+        "achievementPromptUserTitle":
+            MessageLookupByLibrary.simpleMessage("นักสะท้อน"),
         "achievementSelfCareFriendDesc": MessageLookupByLibrary.simpleMessage(
             "เลือก “ต้องการดูแลตัวเอง” 3 ครั้ง"),
         "achievementSelfCareFriendTitle":
@@ -88,6 +100,11 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("เช็คอินรวม 30 วัน"),
         "achievementTotal30Title":
             MessageLookupByLibrary.simpleMessage("30 วันแห่งการดูแล"),
+        "achievementVarietyDesc": MessageLookupByLibrary.simpleMessage(
+            "เช็คอินครบทั้งสามประเภทอารมณ์"),
+        "achievementVarietyTitle":
+            MessageLookupByLibrary.simpleMessage("หลายอารมณ์"),
+        "achievementsSection": MessageLookupByLibrary.simpleMessage("หลักไมล์"),
         "activityTagsPrompt": MessageLookupByLibrary.simpleMessage(
             "วันนี้เกี่ยวกับ… (ไม่บังคับ)"),
         "adFreeExperience":
@@ -114,6 +131,10 @@ class MessageLookup extends MessageLookupByLibrary {
         "breathingGroundingTitle":
             MessageLookupByLibrary.simpleMessage("หายใจและ grounding"),
         "cancel": MessageLookupByLibrary.simpleMessage("ยกเลิก"),
+        "careLibrarySubtitle": MessageLookupByLibrary.simpleMessage(
+            "แบบฝึกจับเวลา — หายใจ ตั้งสติ และการดูแลอ่อนโยน"),
+        "careLibraryTitle":
+            MessageLookupByLibrary.simpleMessage("คลังดูแลตัวเอง"),
         "careSubtitle": MessageLookupByLibrary.simpleMessage(
             "แบบฝึกหัด ความคิดอ่อนโยน และหลักไมล์ของคุณ"),
         "careTitle": MessageLookupByLibrary.simpleMessage("ดูแลตัวเอง"),
@@ -184,6 +205,8 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("วันนี้คุณรู้สึกอย่างไร?"),
         "iapUnavailable": MessageLookupByLibrary.simpleMessage(
             "การซื้อในแอปยังไม่พร้อมใช้งานชั่วคราว"),
+        "inspirationSection":
+            MessageLookupByLibrary.simpleMessage("หนึ่งบรรทัดสำหรับวันนี้"),
         "journalSubtitle": MessageLookupByLibrary.simpleMessage(
             "วันของคุณ ความรู้สึกจริงๆ ของคุณ"),
         "labelDays": MessageLookupByLibrary.simpleMessage("วัน"),
@@ -264,24 +287,42 @@ class MessageLookup extends MessageLookupByLibrary {
             "ใครหรืออะไรทำให้คุณรู้สึกไม่โดดเดี่ยว?"),
         "promptGeneral5": MessageLookupByLibrary.simpleMessage(
             "“พอแล้ว” ในตอนนี้หน้าตาเป็นอย่างไร?"),
+        "promptGeneral6": MessageLookupByLibrary.simpleMessage(
+            "วันนี้คุณอยากขอบคุณตัวเองเรื่องอะไร?"),
+        "promptGeneral7": MessageLookupByLibrary.simpleMessage(
+            "คุณโผล่เพื่อตัวเองตรงไหน แม้เล็กน้อย?"),
+        "promptGeneral8":
+            MessageLookupByLibrary.simpleMessage("อะไรที่รอถึงพรุ่งนี้ได้?"),
         "promptOk1":
             MessageLookupByLibrary.simpleMessage("อะไรกำลังประคองความสงบนี้?"),
         "promptOk2": MessageLookupByLibrary.simpleMessage(
             "บอกชัยชนะเล็กๆ ที่คุณเกือบมองข้าม"),
         "promptOk3": MessageLookupByLibrary.simpleMessage(
             "จะรักษาพลังนี้ไว้สำหรับพรุ่งนี้ได้อย่างไร?"),
+        "promptOk4": MessageLookupByLibrary.simpleMessage(
+            "อะไรช่วยให้ความรู้สึกโอเคนี้มา?"),
+        "promptOk5": MessageLookupByLibrary.simpleMessage(
+            "จะชวนความสงบนี้กลับมาอีกได้อย่างไร?"),
         "promptSelfCare1": MessageLookupByLibrary.simpleMessage(
             "ในชั่วโมงหน้า อะไรจะรู้สึกเหมือนดูแลตัวเอง?"),
         "promptSelfCare2": MessageLookupByLibrary.simpleMessage(
             "ตรงไหนที่คุณขอจากตัวเองให้น้อยลงได้วันนี้?"),
         "promptSelfCare3": MessageLookupByLibrary.simpleMessage(
             "ขอบเขตแบบไหนจะช่วยให้คุณได้พัก?"),
+        "promptSelfCare4":
+            MessageLookupByLibrary.simpleMessage("ร่างกายขอสิ่งใจดีอะไรอยู่?"),
+        "promptSelfCare5": MessageLookupByLibrary.simpleMessage(
+            "แบบฝึกมีคำแนะนำไหนอาจช่วยในห้านาที?"),
         "promptShare1": MessageLookupByLibrary.simpleMessage(
             "ถ้าเพื่อนรู้สึกแบบนี้ คุณจะพูดอะไร?"),
         "promptShare2": MessageLookupByLibrary.simpleMessage(
             "ส่วนไหนของวันนี้ต้องการพื้นที่อีกนิด?"),
         "promptShare3":
             MessageLookupByLibrary.simpleMessage("อารมณ์ไหนอยากถูกเอ่ยชื่อ?"),
+        "promptShare4": MessageLookupByLibrary.simpleMessage(
+            "ถ้าอารมณ์นี้เป็นสีหรืออากาศ มันคืออะไร?"),
+        "promptShare5": MessageLookupByLibrary.simpleMessage(
+            "ส่วนนี้ในตัวคุณต้องการอะไรมากที่สุดตอนนี้?"),
         "purchaseFailed": m5,
         "purchaseIncomplete": MessageLookupByLibrary.simpleMessage(
             "การซื้อยังไม่เสร็จ ลองใหม่หรือกู้คืนการซื้อ"),

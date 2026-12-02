@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:still_here/common/app_theme_colors.dart';
+import 'package:still_here/core/database/local_storage.dart';
 import 'package:still_here/features/care/data/self_care_content.dart';
 import 'package:still_here/widgets/still/still_button.dart';
 
@@ -76,6 +77,8 @@ class _CareSessionPageState extends State<CareSessionPage> {
         _finished = true;
         _remaining = 0;
       });
+      // Track completion for achievements / Rule 4.1 depth metrics.
+      LocalStorage.instance.incrementGuidedSessionCount();
       return;
     }
     HapticFeedback.selectionClick();

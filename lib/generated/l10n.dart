@@ -2319,6 +2319,216 @@ class S {
       args: [],
     );
   }
+
+  /// `First guided session`
+  String get achievementGuidedStarterTitle {
+    return Intl.message(
+      'First guided session',
+      name: 'achievementGuidedStarterTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Complete 1 guided self-care session`
+  String get achievementGuidedStarterDesc {
+    return Intl.message(
+      'Complete 1 guided self-care session',
+      name: 'achievementGuidedStarterDesc',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Practice regular`
+  String get achievementGuidedRegularTitle {
+    return Intl.message(
+      'Practice regular',
+      name: 'achievementGuidedRegularTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Complete 5 guided sessions`
+  String get achievementGuidedRegularDesc {
+    return Intl.message(
+      'Complete 5 guided sessions',
+      name: 'achievementGuidedRegularDesc',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Many moods`
+  String get achievementVarietyTitle {
+    return Intl.message(
+      'Many moods',
+      name: 'achievementVarietyTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Check in with all three mood types`
+  String get achievementVarietyDesc {
+    return Intl.message(
+      'Check in with all three mood types',
+      name: 'achievementVarietyDesc',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Reflective writer`
+  String get achievementPromptUserTitle {
+    return Intl.message(
+      'Reflective writer',
+      name: 'achievementPromptUserTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Use a journal prompt 3 times`
+  String get achievementPromptUserDesc {
+    return Intl.message(
+      'Use a journal prompt 3 times',
+      name: 'achievementPromptUserDesc',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `What would you thank yourself for today?`
+  String get promptGeneral6 {
+    return Intl.message(
+      'What would you thank yourself for today?',
+      name: 'promptGeneral6',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Where did you show up for yourself, even a little?`
+  String get promptGeneral7 {
+    return Intl.message(
+      'Where did you show up for yourself, even a little?',
+      name: 'promptGeneral7',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `What can wait until tomorrow?`
+  String get promptGeneral8 {
+    return Intl.message(
+      'What can wait until tomorrow?',
+      name: 'promptGeneral8',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `What helped this okay feeling arrive?`
+  String get promptOk4 {
+    return Intl.message(
+      'What helped this okay feeling arrive?',
+      name: 'promptOk4',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `How might you invite more of this calm later?`
+  String get promptOk5 {
+    return Intl.message(
+      'How might you invite more of this calm later?',
+      name: 'promptOk5',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `If this feeling had a color or weather, what would it be?`
+  String get promptShare4 {
+    return Intl.message(
+      'If this feeling had a color or weather, what would it be?',
+      name: 'promptShare4',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `What does this part of you need most right now?`
+  String get promptShare5 {
+    return Intl.message(
+      'What does this part of you need most right now?',
+      name: 'promptShare5',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `What is one kind thing your body is asking for?`
+  String get promptSelfCare4 {
+    return Intl.message(
+      'What is one kind thing your body is asking for?',
+      name: 'promptSelfCare4',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Which guided practice might help for five minutes?`
+  String get promptSelfCare5 {
+    return Intl.message(
+      'Which guided practice might help for five minutes?',
+      name: 'promptSelfCare5',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Self-care library`
+  String get careLibraryTitle {
+    return Intl.message(
+      'Self-care library',
+      name: 'careLibraryTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Timed guided practices — breathing, grounding, and gentle care`
+  String get careLibrarySubtitle {
+    return Intl.message(
+      'Timed guided practices — breathing, grounding, and gentle care',
+      name: 'careLibrarySubtitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `A line for today`
+  String get inspirationSection {
+    return Intl.message(
+      'A line for today',
+      name: 'inspirationSection',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Milestones`
+  String get achievementsSection {
+    return Intl.message(
+      'Milestones',
+      name: 'achievementsSection',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

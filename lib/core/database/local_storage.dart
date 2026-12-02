@@ -14,6 +14,8 @@ class LocalStorage {
   static const String _greetingsKey = '${_prefix}greeting_cache';
   static const String _settingsKey = '${_prefix}app_settings';
   static const String _onboardingDoneKey = '${_prefix}onboarding_done';
+  static const String _guidedSessionsKey = '${_prefix}guided_sessions_count';
+  static const String _promptUsesKey = '${_prefix}prompt_uses_count';
 
   // ---------- Check-ins ----------
   Future<List<CheckIn>> getAllCheckIns() async {
@@ -197,11 +199,34 @@ class LocalStorage {
     await AsyncStorage.instance.setBool(_onboardingDoneKey, done);
   }
 
+  // ---------- Guided sessions & prompt usage (Rule 4.1 depth metrics) ----------
+  Future<int> getGuidedSessionCount() async {
+    return AsyncStorage.instance.getInt(_guidedSessionsKey) ?? 0;
+  }
+
+  Future<int> incrementGuidedSessionCount() async {
+    final n = (await getGuidedSessionCount()) + 1;
+    await AsyncStorage.instance.setInt(_guidedSessionsKey, n);
+    return n;
+  }
+
+  Future<int> getPromptUseCount() async {
+    return AsyncStorage.instance.getInt(_promptUsesKey) ?? 0;
+  }
+
+  Future<int> incrementPromptUseCount() async {
+    final n = (await getPromptUseCount()) + 1;
+    await AsyncStorage.instance.setInt(_promptUsesKey, n);
+    return n;
+  }
+
   // ---------- Clear all ----------
   Future<void> clearAll() async {
     await AsyncStorage.instance.remove(_checkInsKey);
     await AsyncStorage.instance.remove(_greetingsKey);
     await AsyncStorage.instance.remove(_settingsKey);
     await AsyncStorage.instance.remove(_onboardingDoneKey);
+    await AsyncStorage.instance.remove(_guidedSessionsKey);
+    await AsyncStorage.instance.remove(_promptUsesKey);
   }
 }

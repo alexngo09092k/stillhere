@@ -51,10 +51,22 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("完成第一次签到"),
         "achievementFirstCheckinTitle":
             MessageLookupByLibrary.simpleMessage("旅程开始"),
+        "achievementGuidedRegularDesc":
+            MessageLookupByLibrary.simpleMessage("完成5次引导练习"),
+        "achievementGuidedRegularTitle":
+            MessageLookupByLibrary.simpleMessage("稳定练习"),
+        "achievementGuidedStarterDesc":
+            MessageLookupByLibrary.simpleMessage("完成1次引导式自我照顾"),
+        "achievementGuidedStarterTitle":
+            MessageLookupByLibrary.simpleMessage("第一次引导练习"),
         "achievementNoteWriterDesc":
             MessageLookupByLibrary.simpleMessage("在5次签到中写下笔记"),
         "achievementNoteWriterTitle":
             MessageLookupByLibrary.simpleMessage("书写者"),
+        "achievementPromptUserDesc":
+            MessageLookupByLibrary.simpleMessage("使用日记提示3次"),
+        "achievementPromptUserTitle":
+            MessageLookupByLibrary.simpleMessage("会反思的书写者"),
         "achievementSelfCareFriendDesc":
             MessageLookupByLibrary.simpleMessage("选择“需要自我照顾”3次"),
         "achievementSelfCareFriendTitle":
@@ -86,6 +98,10 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("累计签到30天"),
         "achievementTotal30Title":
             MessageLookupByLibrary.simpleMessage("30天的关怀"),
+        "achievementVarietyDesc":
+            MessageLookupByLibrary.simpleMessage("用过全部三种心情类型打卡"),
+        "achievementVarietyTitle": MessageLookupByLibrary.simpleMessage("多种心情"),
+        "achievementsSection": MessageLookupByLibrary.simpleMessage("里程碑"),
         "activityTagsPrompt":
             MessageLookupByLibrary.simpleMessage("今天与…有关（可选）"),
         "adFreeExperience": MessageLookupByLibrary.simpleMessage("无广告体验"),
@@ -106,6 +122,9 @@ class MessageLookup extends MessageLookupByLibrary {
         "breathingGroundingTitle":
             MessageLookupByLibrary.simpleMessage("呼吸与接地练习"),
         "cancel": MessageLookupByLibrary.simpleMessage("取消"),
+        "careLibrarySubtitle":
+            MessageLookupByLibrary.simpleMessage("计时引导练习——呼吸、落地与轻柔照顾"),
+        "careLibraryTitle": MessageLookupByLibrary.simpleMessage("自我照顾库"),
         "careSubtitle": MessageLookupByLibrary.simpleMessage("练习、温柔的想法与你的里程碑"),
         "careTitle": MessageLookupByLibrary.simpleMessage("关怀"),
         "careTodaysNote": MessageLookupByLibrary.simpleMessage("今日提醒"),
@@ -161,6 +180,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "howAreYouFeelingToday":
             MessageLookupByLibrary.simpleMessage("今天感觉怎么样？"),
         "iapUnavailable": MessageLookupByLibrary.simpleMessage("应用内购买暂时不可用。"),
+        "inspirationSection": MessageLookupByLibrary.simpleMessage("今日一句"),
         "journalSubtitle": MessageLookupByLibrary.simpleMessage("你的日子，真实的感受。"),
         "labelDays": MessageLookupByLibrary.simpleMessage("天数"),
         "labelOk": MessageLookupByLibrary.simpleMessage("还好"),
@@ -224,18 +244,31 @@ class MessageLookup extends MessageLookupByLibrary {
         "promptGeneral4": MessageLookupByLibrary.simpleMessage("谁或什么让你少一点孤单？"),
         "promptGeneral5":
             MessageLookupByLibrary.simpleMessage("此刻的“足够”会是什么样子？"),
+        "promptGeneral6": MessageLookupByLibrary.simpleMessage("今天想为自己感谢什么？"),
+        "promptGeneral7":
+            MessageLookupByLibrary.simpleMessage("你在哪里为了自己出现过，哪怕一点点？"),
+        "promptGeneral8": MessageLookupByLibrary.simpleMessage("有什么可以留到明天？"),
         "promptOk1": MessageLookupByLibrary.simpleMessage("是什么在支撑这份平静？"),
         "promptOk2": MessageLookupByLibrary.simpleMessage("说出一个你差点忽略的小胜利。"),
         "promptOk3": MessageLookupByLibrary.simpleMessage("明天可以怎样守护这份能量？"),
+        "promptOk4": MessageLookupByLibrary.simpleMessage("是什么让这份“还好”到来？"),
+        "promptOk5": MessageLookupByLibrary.simpleMessage("之后可以怎样再邀请一点这样的平静？"),
         "promptSelfCare1":
             MessageLookupByLibrary.simpleMessage("接下来一小时，什么会让你感到被照顾？"),
         "promptSelfCare2":
             MessageLookupByLibrary.simpleMessage("今天哪里可以对自己要求少一点？"),
         "promptSelfCare3": MessageLookupByLibrary.simpleMessage("怎样的边界能帮你休息？"),
+        "promptSelfCare4":
+            MessageLookupByLibrary.simpleMessage("身体在请求哪一件温柔的事？"),
+        "promptSelfCare5":
+            MessageLookupByLibrary.simpleMessage("哪一个引导练习可能在五分钟内有帮助？"),
         "promptShare1":
             MessageLookupByLibrary.simpleMessage("如果朋友有这种感受，你会说什么？"),
         "promptShare2": MessageLookupByLibrary.simpleMessage("今天的哪一部分需要多一点空间？"),
         "promptShare3": MessageLookupByLibrary.simpleMessage("哪种情绪想被命名？"),
+        "promptShare4":
+            MessageLookupByLibrary.simpleMessage("如果这份感觉是一种颜色或天气，会是什么？"),
+        "promptShare5": MessageLookupByLibrary.simpleMessage("你内心的这部分现在最需要什么？"),
         "purchaseFailed": m5,
         "purchaseIncomplete":
             MessageLookupByLibrary.simpleMessage("购买未完成。请重试或恢复购买。"),

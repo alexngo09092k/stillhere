@@ -51,10 +51,22 @@ class MessageLookup extends MessageLookupByLibrary {
             "Complete your first check-in"),
         "achievementFirstCheckinTitle":
             MessageLookupByLibrary.simpleMessage("Journey begins"),
+        "achievementGuidedRegularDesc":
+            MessageLookupByLibrary.simpleMessage("Complete 5 guided sessions"),
+        "achievementGuidedRegularTitle":
+            MessageLookupByLibrary.simpleMessage("Practice regular"),
+        "achievementGuidedStarterDesc": MessageLookupByLibrary.simpleMessage(
+            "Complete 1 guided self-care session"),
+        "achievementGuidedStarterTitle":
+            MessageLookupByLibrary.simpleMessage("First guided session"),
         "achievementNoteWriterDesc":
             MessageLookupByLibrary.simpleMessage("Write a note on 5 check-ins"),
         "achievementNoteWriterTitle":
             MessageLookupByLibrary.simpleMessage("The writer"),
+        "achievementPromptUserDesc": MessageLookupByLibrary.simpleMessage(
+            "Use a journal prompt 3 times"),
+        "achievementPromptUserTitle":
+            MessageLookupByLibrary.simpleMessage("Reflective writer"),
         "achievementSelfCareFriendDesc": MessageLookupByLibrary.simpleMessage(
             "Choose “Need self-care” 3 times"),
         "achievementSelfCareFriendTitle":
@@ -87,6 +99,12 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("30 total check-in days"),
         "achievementTotal30Title":
             MessageLookupByLibrary.simpleMessage("30 days of care"),
+        "achievementVarietyDesc": MessageLookupByLibrary.simpleMessage(
+            "Check in with all three mood types"),
+        "achievementVarietyTitle":
+            MessageLookupByLibrary.simpleMessage("Many moods"),
+        "achievementsSection":
+            MessageLookupByLibrary.simpleMessage("Milestones"),
         "activityTagsPrompt":
             MessageLookupByLibrary.simpleMessage("Today was about… (optional)"),
         "adFreeExperience":
@@ -113,6 +131,10 @@ class MessageLookup extends MessageLookupByLibrary {
         "breathingGroundingTitle":
             MessageLookupByLibrary.simpleMessage("Breathing & grounding"),
         "cancel": MessageLookupByLibrary.simpleMessage("Cancel"),
+        "careLibrarySubtitle": MessageLookupByLibrary.simpleMessage(
+            "Timed guided practices — breathing, grounding, and gentle care"),
+        "careLibraryTitle":
+            MessageLookupByLibrary.simpleMessage("Self-care library"),
         "careSubtitle": MessageLookupByLibrary.simpleMessage(
             "Exercises, gentle ideas and your milestones"),
         "careTitle": MessageLookupByLibrary.simpleMessage("Care"),
@@ -187,6 +209,8 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("How are you feeling today?"),
         "iapUnavailable": MessageLookupByLibrary.simpleMessage(
             "In-app purchases are temporarily unavailable."),
+        "inspirationSection":
+            MessageLookupByLibrary.simpleMessage("A line for today"),
         "journalSubtitle": MessageLookupByLibrary.simpleMessage(
             "Your days, your real feelings."),
         "labelDays": MessageLookupByLibrary.simpleMessage("Days"),
@@ -263,24 +287,42 @@ class MessageLookup extends MessageLookupByLibrary {
             "Who or what made you feel less alone?"),
         "promptGeneral5": MessageLookupByLibrary.simpleMessage(
             "What would “enough” look like right now?"),
+        "promptGeneral6": MessageLookupByLibrary.simpleMessage(
+            "What would you thank yourself for today?"),
+        "promptGeneral7": MessageLookupByLibrary.simpleMessage(
+            "Where did you show up for yourself, even a little?"),
+        "promptGeneral8": MessageLookupByLibrary.simpleMessage(
+            "What can wait until tomorrow?"),
         "promptOk1": MessageLookupByLibrary.simpleMessage(
             "What is supporting this calm?"),
         "promptOk2": MessageLookupByLibrary.simpleMessage(
             "Name one small win you almost overlooked."),
         "promptOk3": MessageLookupByLibrary.simpleMessage(
             "How can you protect this energy tomorrow?"),
+        "promptOk4": MessageLookupByLibrary.simpleMessage(
+            "What helped this okay feeling arrive?"),
+        "promptOk5": MessageLookupByLibrary.simpleMessage(
+            "How might you invite more of this calm later?"),
         "promptSelfCare1": MessageLookupByLibrary.simpleMessage(
             "What would feel caring in the next hour?"),
         "promptSelfCare2": MessageLookupByLibrary.simpleMessage(
             "Where can you ask for less of yourself today?"),
         "promptSelfCare3": MessageLookupByLibrary.simpleMessage(
             "What boundary would help you rest?"),
+        "promptSelfCare4": MessageLookupByLibrary.simpleMessage(
+            "What is one kind thing your body is asking for?"),
+        "promptSelfCare5": MessageLookupByLibrary.simpleMessage(
+            "Which guided practice might help for five minutes?"),
         "promptShare1": MessageLookupByLibrary.simpleMessage(
             "What would you say if a friend felt this way?"),
         "promptShare2": MessageLookupByLibrary.simpleMessage(
             "Which part of today needs a little more room?"),
         "promptShare3": MessageLookupByLibrary.simpleMessage(
             "What emotion is asking to be named?"),
+        "promptShare4": MessageLookupByLibrary.simpleMessage(
+            "If this feeling had a color or weather, what would it be?"),
+        "promptShare5": MessageLookupByLibrary.simpleMessage(
+            "What does this part of you need most right now?"),
         "purchaseFailed": m5,
         "purchaseIncomplete": MessageLookupByLibrary.simpleMessage(
             "Purchase not completed. Try again or restore purchases."),
