@@ -385,10 +385,10 @@ packages:
     dependency: "direct main"
     description:
       name: fluttering_iap
-      sha256: "52ed92ff6acb31f772c6d0a450157c133799beb882c21ca2388737290ea6edd8"
+      sha256: "4b66474683604ca376330d5fb85442f99e65b52353a6eb5e07377e6f70241d1f"
       url: "https://pub.dev"
     source: hosted
-    version: "4.0.0"
+    version: "4.0.1"
   fluttering_remote_config:
     dependency: "direct main"
     description:
@@ -665,10 +665,10 @@ packages:
     dependency: transitive
     description:
       name: octo_image
-      sha256: "1eabd04ba4371863a91a063feba8069f0f15c4ad9d9a72fbcd3cab1ecd86ea6c"
+      sha256: d8f786cbde07f240647546bba19016f128f3caf12fd6eede7d93ed7ad9fe1644
       url: "https://pub.dev"
     source: hosted
-    version: "2.1.5"
+    version: "2.2.0"
   package_config:
     dependency: transitive
     description:
