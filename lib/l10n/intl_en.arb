@@ -304,5 +304,10 @@
   "achievementNoteWriterTitle": "The writer",
   "achievementNoteWriterDesc": "Write a note on 5 check-ins",
   "achievementSelfCareFriendTitle": "Friend to yourself",
-  "achievementSelfCareFriendDesc": "Choose “Need self-care” 3 times"
+  "achievementSelfCareFriendDesc": "Choose “Need self-care” 3 times",
+  "tapToAddToNote": "Tap to add to your note",
+  "suggestionsMatchedToday": "Matched to how you checked in today",
+  "startGuidedSession": "Start guided session",
+  "thisWeekAtAGlance": "This week at a glance",
+  "onThisDay": "On this day"
 }

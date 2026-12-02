@@ -226,6 +226,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "noteOptional": MessageLookupByLibrary.simpleMessage("Note (optional)"),
         "noteTooLong": MessageLookupByLibrary.simpleMessage(
             "Note is too long (max 500 characters)."),
+        "onThisDay": MessageLookupByLibrary.simpleMessage("On this day"),
         "onboard1Body": MessageLookupByLibrary.simpleMessage(
             "You don\'t always have to be fine. You can share in your own way."),
         "onboard1Title":
@@ -324,6 +325,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "skip": MessageLookupByLibrary.simpleMessage("Skip"),
         "splashTagline":
             MessageLookupByLibrary.simpleMessage("A little space for you"),
+        "startGuidedSession":
+            MessageLookupByLibrary.simpleMessage("Start guided session"),
         "statusOk": MessageLookupByLibrary.simpleMessage("Okay"),
         "statusOkSubtitle":
             MessageLookupByLibrary.simpleMessage("And that is enough."),
@@ -344,6 +347,8 @@ class MessageLookup extends MessageLookupByLibrary {
             "Based on how you have been feeling"),
         "suggestionsForTodayTitle":
             MessageLookupByLibrary.simpleMessage("Suggestions for today"),
+        "suggestionsMatchedToday": MessageLookupByLibrary.simpleMessage(
+            "Matched to how you checked in today"),
         "tagFamily": MessageLookupByLibrary.simpleMessage("Family"),
         "tagFood": MessageLookupByLibrary.simpleMessage("Food"),
         "tagFriends": MessageLookupByLibrary.simpleMessage("Friends"),
@@ -354,6 +359,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "tagRest": MessageLookupByLibrary.simpleMessage("Rest"),
         "tagStudy": MessageLookupByLibrary.simpleMessage("Study"),
         "tagWork": MessageLookupByLibrary.simpleMessage("Work"),
+        "tapToAddToNote":
+            MessageLookupByLibrary.simpleMessage("Tap to add to your note"),
         "thankYouCheckIn": MessageLookupByLibrary.simpleMessage(
             "Thank you for taking\na moment for yourself."),
         "thankYouForBeingHere":
@@ -364,6 +371,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "themeDark": MessageLookupByLibrary.simpleMessage("Dark"),
         "themeLight": MessageLookupByLibrary.simpleMessage("Light"),
         "themeSystem": MessageLookupByLibrary.simpleMessage("System"),
+        "thisWeekAtAGlance":
+            MessageLookupByLibrary.simpleMessage("This week at a glance"),
         "tipAfterOk": MessageLookupByLibrary.simpleMessage(
             "Notice one thing that is okay enough right now. Let it be enough for this moment."),
         "tipAfterSelfCare": MessageLookupByLibrary.simpleMessage(

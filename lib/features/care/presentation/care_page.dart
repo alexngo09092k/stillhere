@@ -131,13 +131,7 @@ class CarePageState extends State<CarePage> {
                     title: s.suggestionsForTodayTitle,
                     subtitle: _todayStatus == null
                         ? s.suggestionsForTodaySubtitle
-                        : (lang == 'vi'
-                            ? 'Gợi ý theo cảm xúc bạn ghi hôm nay'
-                            : lang == 'th'
-                                ? 'คำแนะนำตามอารมณ์ที่คุณบันทึกวันนี้'
-                                : lang == 'zh'
-                                    ? '根据你今天记录的心情推荐'
-                                    : 'Matched to how you checked in today'),
+                        : s.suggestionsMatchedToday,
                   ),
                   const SizedBox(height: 10),
                   ...ideas.take(5).map(
@@ -224,12 +218,7 @@ class _IdeaCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final guideLabel = switch (lang) {
-      'vi' => 'Bắt đầu hướng dẫn',
-      'th' => 'เริ่มแบบมีคำแนะนำ',
-      'zh' => '开始引导练习',
-      _ => 'Start guided session',
-    };
+    final guideLabel = S.of(context).startGuidedSession;
 
     return StillPressable(
       onTap: idea.isGuided ? () => _open(context) : null,

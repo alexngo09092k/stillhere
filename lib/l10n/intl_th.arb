@@ -276,5 +276,10 @@
   "achievementNoteWriterTitle": "นักเขียน",
   "achievementNoteWriterDesc": "เขียนโน้ตในเช็คอิน 5 ครั้ง",
   "achievementSelfCareFriendTitle": "เพื่อนของตัวเอง",
-  "achievementSelfCareFriendDesc": "เลือก “ต้องการดูแลตัวเอง” 3 ครั้ง"
+  "achievementSelfCareFriendDesc": "เลือก “ต้องการดูแลตัวเอง” 3 ครั้ง",
+  "tapToAddToNote": "แตะเพื่อใส่ในบันทึก",
+  "suggestionsMatchedToday": "คำแนะนำตามอารมณ์ที่คุณบันทึกวันนี้",
+  "startGuidedSession": "เริ่มแบบมีคำแนะนำ",
+  "thisWeekAtAGlance": "มุมมองสัปดาห์นี้",
+  "onThisDay": "วันนี้ในปีก่อน"
 }

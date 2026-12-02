@@ -276,5 +276,10 @@
   "achievementNoteWriterTitle": "Người viết",
   "achievementNoteWriterDesc": "Viết note trong 5 lần check-in",
   "achievementSelfCareFriendTitle": "Bạn của bản thân",
-  "achievementSelfCareFriendDesc": "Chọn “Cần tự chăm sóc” 3 lần"
+  "achievementSelfCareFriendDesc": "Chọn “Cần tự chăm sóc” 3 lần",
+  "tapToAddToNote": "Chạm để chèn vào ghi chú",
+  "suggestionsMatchedToday": "Gợi ý theo cảm xúc bạn ghi hôm nay",
+  "startGuidedSession": "Bắt đầu hướng dẫn",
+  "thisWeekAtAGlance": "Góc nhìn tuần này",
+  "onThisDay": "Ngày này trước đây"
 }

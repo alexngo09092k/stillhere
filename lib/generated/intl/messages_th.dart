@@ -225,6 +225,7 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("บันทึก (ไม่บังคับ)"),
         "noteTooLong": MessageLookupByLibrary.simpleMessage(
             "บันทึกยาวเกินไป (สูงสุด 500 ตัวอักษร)"),
+        "onThisDay": MessageLookupByLibrary.simpleMessage("วันนี้ในปีก่อน"),
         "onboard1Body": MessageLookupByLibrary.simpleMessage(
             "ไม่จำเป็นต้องโอเคเสมอ คุณแชร์ได้ในแบบของคุณ"),
         "onboard1Title":
@@ -325,6 +326,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "skip": MessageLookupByLibrary.simpleMessage("ข้าม"),
         "splashTagline":
             MessageLookupByLibrary.simpleMessage("พื้นที่เล็กๆ สำหรับคุณ"),
+        "startGuidedSession":
+            MessageLookupByLibrary.simpleMessage("เริ่มแบบมีคำแนะนำ"),
         "statusOk": MessageLookupByLibrary.simpleMessage("โอเค"),
         "statusOkSubtitle":
             MessageLookupByLibrary.simpleMessage("และแค่นั้นก็พอ"),
@@ -345,6 +348,8 @@ class MessageLookup extends MessageLookupByLibrary {
             "อิงจากความรู้สึกของคุณเมื่อเร็ว ๆ นี้"),
         "suggestionsForTodayTitle":
             MessageLookupByLibrary.simpleMessage("คำแนะนำสำหรับวันนี้"),
+        "suggestionsMatchedToday": MessageLookupByLibrary.simpleMessage(
+            "คำแนะนำตามอารมณ์ที่คุณบันทึกวันนี้"),
         "tagFamily": MessageLookupByLibrary.simpleMessage("ครอบครัว"),
         "tagFood": MessageLookupByLibrary.simpleMessage("อาหาร"),
         "tagFriends": MessageLookupByLibrary.simpleMessage("เพื่อน"),
@@ -355,6 +360,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "tagRest": MessageLookupByLibrary.simpleMessage("พักผ่อน"),
         "tagStudy": MessageLookupByLibrary.simpleMessage("การเรียน"),
         "tagWork": MessageLookupByLibrary.simpleMessage("งาน"),
+        "tapToAddToNote":
+            MessageLookupByLibrary.simpleMessage("แตะเพื่อใส่ในบันทึก"),
         "thankYouCheckIn": MessageLookupByLibrary.simpleMessage(
             "ขอบคุณที่ให้เวลา\nกับตัวเองสักนิด"),
         "thankYouForBeingHere":
@@ -365,6 +372,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "themeDark": MessageLookupByLibrary.simpleMessage("มืด"),
         "themeLight": MessageLookupByLibrary.simpleMessage("สว่าง"),
         "themeSystem": MessageLookupByLibrary.simpleMessage("ระบบ"),
+        "thisWeekAtAGlance":
+            MessageLookupByLibrary.simpleMessage("มุมมองสัปดาห์นี้"),
         "tipAfterOk": MessageLookupByLibrary.simpleMessage(
             "สังเกตสิ่งหนึ่งที่พอดีดีในตอนนี้ และยอมรับว่าแค่นี้ก็พอสำหรับช่วงเวลานี้"),
         "tipAfterSelfCare": MessageLookupByLibrary.simpleMessage(

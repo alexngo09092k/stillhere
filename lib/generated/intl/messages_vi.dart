@@ -230,6 +230,7 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("Ghi chú (không bắt buộc)"),
         "noteTooLong": MessageLookupByLibrary.simpleMessage(
             "Ghi chú quá dài (tối đa 500 ký tự)."),
+        "onThisDay": MessageLookupByLibrary.simpleMessage("Ngày này trước đây"),
         "onboard1Body": MessageLookupByLibrary.simpleMessage(
             "Không cần phải luôn ổn. Bạn có thể chia sẻ theo cách của mình."),
         "onboard1Title": MessageLookupByLibrary.simpleMessage(
@@ -329,6 +330,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "skip": MessageLookupByLibrary.simpleMessage("Bỏ qua"),
         "splashTagline": MessageLookupByLibrary.simpleMessage(
             "Một khoảng lặng dành cho bạn"),
+        "startGuidedSession":
+            MessageLookupByLibrary.simpleMessage("Bắt đầu hướng dẫn"),
         "statusOk": MessageLookupByLibrary.simpleMessage("Ổn"),
         "statusOkSubtitle":
             MessageLookupByLibrary.simpleMessage("Và mình trân trọng điều đó."),
@@ -349,6 +352,8 @@ class MessageLookup extends MessageLookupByLibrary {
             "Dựa trên cảm xúc gần nhất của bạn"),
         "suggestionsForTodayTitle":
             MessageLookupByLibrary.simpleMessage("Gợi ý cho hôm nay"),
+        "suggestionsMatchedToday": MessageLookupByLibrary.simpleMessage(
+            "Gợi ý theo cảm xúc bạn ghi hôm nay"),
         "tagFamily": MessageLookupByLibrary.simpleMessage("Gia đình"),
         "tagFood": MessageLookupByLibrary.simpleMessage("Ăn uống"),
         "tagFriends": MessageLookupByLibrary.simpleMessage("Bạn bè"),
@@ -359,6 +364,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "tagRest": MessageLookupByLibrary.simpleMessage("Nghỉ ngơi"),
         "tagStudy": MessageLookupByLibrary.simpleMessage("Học tập"),
         "tagWork": MessageLookupByLibrary.simpleMessage("Công việc"),
+        "tapToAddToNote":
+            MessageLookupByLibrary.simpleMessage("Chạm để chèn vào ghi chú"),
         "thankYouCheckIn": MessageLookupByLibrary.simpleMessage(
             "Cảm ơn bạn đã dành\nmột chút thời gian cho mình."),
         "thankYouForBeingHere":
@@ -369,6 +376,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "themeDark": MessageLookupByLibrary.simpleMessage("Tối"),
         "themeLight": MessageLookupByLibrary.simpleMessage("Sáng"),
         "themeSystem": MessageLookupByLibrary.simpleMessage("Hệ thống"),
+        "thisWeekAtAGlance":
+            MessageLookupByLibrary.simpleMessage("Góc nhìn tuần này"),
         "tipAfterOk": MessageLookupByLibrary.simpleMessage(
             "Hãy để ý một điều đang ổn vừa đủ lúc này. Cứ để nó là đủ cho khoảnh khắc này."),
         "tipAfterSelfCare": MessageLookupByLibrary.simpleMessage(

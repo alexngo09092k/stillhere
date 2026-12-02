@@ -193,6 +193,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "noteHintPersonal": MessageLookupByLibrary.simpleMessage("给自己写几句话…"),
         "noteOptional": MessageLookupByLibrary.simpleMessage("备注（可选）"),
         "noteTooLong": MessageLookupByLibrary.simpleMessage("备注过长（最多 500 字）。"),
+        "onThisDay": MessageLookupByLibrary.simpleMessage("往年的今天"),
         "onboard1Body":
             MessageLookupByLibrary.simpleMessage("不必总是很好。你可以按自己的方式分享。"),
         "onboard1Title": MessageLookupByLibrary.simpleMessage("每天一个小小停顿"),
@@ -269,6 +270,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "settingsTitle": MessageLookupByLibrary.simpleMessage("设置"),
         "skip": MessageLookupByLibrary.simpleMessage("跳过"),
         "splashTagline": MessageLookupByLibrary.simpleMessage("为你留出的一小片空间"),
+        "startGuidedSession": MessageLookupByLibrary.simpleMessage("开始引导练习"),
         "statusOk": MessageLookupByLibrary.simpleMessage("还好"),
         "statusOkSubtitle": MessageLookupByLibrary.simpleMessage("这样就够了。"),
         "statusOkTitle": MessageLookupByLibrary.simpleMessage("我还好。"),
@@ -285,6 +287,8 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("基于你最近的感受"),
         "suggestionsForTodayTitle":
             MessageLookupByLibrary.simpleMessage("今日建议"),
+        "suggestionsMatchedToday":
+            MessageLookupByLibrary.simpleMessage("根据你今天记录的心情推荐"),
         "tagFamily": MessageLookupByLibrary.simpleMessage("家庭"),
         "tagFood": MessageLookupByLibrary.simpleMessage("饮食"),
         "tagFriends": MessageLookupByLibrary.simpleMessage("朋友"),
@@ -295,6 +299,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "tagRest": MessageLookupByLibrary.simpleMessage("休息"),
         "tagStudy": MessageLookupByLibrary.simpleMessage("学习"),
         "tagWork": MessageLookupByLibrary.simpleMessage("工作"),
+        "tapToAddToNote": MessageLookupByLibrary.simpleMessage("点按以插入笔记"),
         "thankYouCheckIn":
             MessageLookupByLibrary.simpleMessage("谢谢你为自己\n留出一点时间。"),
         "thankYouForBeingHere":
@@ -305,6 +310,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "themeDark": MessageLookupByLibrary.simpleMessage("深色"),
         "themeLight": MessageLookupByLibrary.simpleMessage("浅色"),
         "themeSystem": MessageLookupByLibrary.simpleMessage("跟随系统"),
+        "thisWeekAtAGlance": MessageLookupByLibrary.simpleMessage("本周小结"),
         "tipAfterOk":
             MessageLookupByLibrary.simpleMessage("留意此刻一件已经足够好的小事。就让它成为这一刻的足够。"),
         "tipAfterSelfCare":

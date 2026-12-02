@@ -259,18 +259,7 @@ class _CheckInPageState extends State<CheckInPage> {
                               ),
                               const SizedBox(height: 8),
                               Text(
-                                Localizations.localeOf(context).languageCode ==
-                                        'vi'
-                                    ? 'Chạm để chèn vào ghi chú'
-                                    : Localizations.localeOf(context)
-                                                .languageCode ==
-                                            'th'
-                                        ? 'แตะเพื่อใส่ในบันทึก'
-                                        : Localizations.localeOf(context)
-                                                    .languageCode ==
-                                                'zh'
-                                            ? '点按以插入笔记'
-                                            : 'Tap to add to your note',
+                                S.of(context).tapToAddToNote,
                                 style: TextStyle(
                                   fontSize: 12,
                                   fontWeight: FontWeight.w600,

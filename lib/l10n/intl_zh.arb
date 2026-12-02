@@ -276,5 +276,10 @@
   "achievementNoteWriterTitle": "书写者",
   "achievementNoteWriterDesc": "在5次签到中写下笔记",
   "achievementSelfCareFriendTitle": "自己的朋友",
-  "achievementSelfCareFriendDesc": "选择“需要自我照顾”3次"
+  "achievementSelfCareFriendDesc": "选择“需要自我照顾”3次",
+  "tapToAddToNote": "点按以插入笔记",
+  "suggestionsMatchedToday": "根据你今天记录的心情推荐",
+  "startGuidedSession": "开始引导练习",
+  "thisWeekAtAGlance": "本周小结",
+  "onThisDay": "往年的今天"
 }

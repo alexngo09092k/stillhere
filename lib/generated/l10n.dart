@@ -2269,6 +2269,56 @@ class S {
       args: [],
     );
   }
+
+  /// `Tap to add to your note`
+  String get tapToAddToNote {
+    return Intl.message(
+      'Tap to add to your note',
+      name: 'tapToAddToNote',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Matched to how you checked in today`
+  String get suggestionsMatchedToday {
+    return Intl.message(
+      'Matched to how you checked in today',
+      name: 'suggestionsMatchedToday',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Start guided session`
+  String get startGuidedSession {
+    return Intl.message(
+      'Start guided session',
+      name: 'startGuidedSession',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `This week at a glance`
+  String get thisWeekAtAGlance {
+    return Intl.message(
+      'This week at a glance',
+      name: 'thisWeekAtAGlance',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `On this day`
+  String get onThisDay {
+    return Intl.message(
+      'On this day',
+      name: 'onThisDay',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

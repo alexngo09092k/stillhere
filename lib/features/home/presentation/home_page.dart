@@ -342,13 +342,7 @@ class _HomePageState extends State<HomePage> with WidgetsBindingObserver {
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
                               Text(
-                                Localizations.localeOf(context).languageCode == 'vi'
-                                    ? 'Góc nhìn tuần này'
-                                    : Localizations.localeOf(context).languageCode == 'th'
-                                        ? 'มุมมองสัปดาห์นี้'
-                                        : Localizations.localeOf(context).languageCode == 'zh'
-                                            ? '本周小结'
-                                            : 'This week at a glance',
+                                S.of(context).thisWeekAtAGlance,
                                 style: TextStyle(
                                   fontSize: 13,
                                   fontWeight: FontWeight.w700,
@@ -439,13 +433,7 @@ class _HomePageState extends State<HomePage> with WidgetsBindingObserver {
                         const SizedBox(width: 12),
                         Expanded(
                           child: Text(
-                            Localizations.localeOf(context).languageCode == 'vi'
-                                ? 'Ngày này trước đây'
-                                : Localizations.localeOf(context).languageCode == 'th'
-                                    ? 'วันนี้ในปีก่อน'
-                                    : Localizations.localeOf(context).languageCode == 'zh'
-                                        ? '往年的今天'
-                                        : 'On this day',
+                            S.of(context).onThisDay,
                             style: TextStyle(
                               fontSize: 13,
                               fontWeight: FontWeight.w700,
