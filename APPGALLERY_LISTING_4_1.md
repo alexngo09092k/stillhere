@@ -13,10 +13,11 @@ Still Here is a gentle daily wellbeing companion built for privacy and depth —
 
 What makes it different:
 
-• **Local-first journal** — Mood check-ins, notes, and activity tags stay on your device. No account required.  
+• **Local-first journal** — Mood check-ins, guided reflection prompts, notes, and activity tags stay on your device. No account required.  
 • **Guided self-care sessions** — Timed step-by-step practices (4-7-8 breathing, box breathing, 5-4-3-2-1 grounding, and more). Not just static text.  
-• **Time-aware greetings** — Original morning / afternoon / evening messages in English, Vietnamese, Thai, and Chinese. Optional on-device AI greeting when configured.  
-• **Weekly insight** — A private summary of your recent check-ins and streak, computed only from local data.  
+• **Mood-aware care toolkit** — Suggestions change based on how you checked in today.  
+• **Weekly insight & reflection** — A private summary of recent check-ins plus a rotating reflection question, computed only from local data.  
+• **On this day** — Gentle memories from the same date in past years, when you have them.  
 • **History & stats** — Calendar journal, mood distribution, streaks, and achievements.  
 • **Daily reminder** — Optional local notification at a time you choose.
 
@@ -28,10 +29,11 @@ Still Here là người bạn wellbeing mỗi ngày, ưu tiên riêng tư và ch
 
 Điểm khác biệt:
 
-• **Nhật ký local-first** — Check-in cảm xúc, ghi chú và thẻ hoạt động lưu trên máy. Không bắt buộc tài khoản.  
+• **Nhật ký local-first** — Check-in cảm xúc, gợi ý phản chiếu, ghi chú và thẻ hoạt động lưu trên máy. Không bắt buộc tài khoản.  
 • **Phiên tự chăm sóc có hướng dẫn** — Bài tập theo từng bước có đồng hồ (thở 4-7-8, thở hộp, grounding 5-4-3-2-1…). Không chỉ đoạn chữ tĩnh.  
-• **Lời chào theo khung giờ** — Nội dung gốc sáng / chiều / tối bằng tiếng Việt, Anh, Thái, Trung. Có thể bật lời chào AI khi đã cấu hình.  
-• **Góc nhìn tuần** — Tóm tắt check-in và chuỗi ngày từ dữ liệu local.  
+• **Bộ công cụ Care theo cảm xúc** — Gợi ý thay đổi theo mood bạn check-in hôm nay.  
+• **Góc nhìn tuần & câu hỏi phản chiếu** — Tóm tắt check-in + câu hỏi xoay vòng, chỉ từ dữ liệu local.  
+• **Ngày này trước đây** — Kỷ niệm nhẹ nhàng cùng ngày trong quá khứ (nếu có).  
 • **Lịch sử & thống kê** — Nhật ký lịch, phân bố cảm xúc, streak, thành tựu.  
 • **Nhắc nhở** — Thông báo local theo giờ bạn chọn.
 
@@ -39,27 +41,29 @@ Still Here là người bạn wellbeing mỗi ngày, ưu tiên riêng tư và ch
 
 Thank you for the suggestion regarding rule 4.1.
 
-Still Here is not a web wrapper, link list, or template reskin. It provides differentiated local wellbeing features:
+Still Here is not a web wrapper, link list, or template reskin. It provides multiple differentiated local wellbeing content types:
 
-1. Guided timed self-care sessions (breathing & grounding) — open Care tab → tap any exercise → Start.  
-2. Daily check-in with mood, activity tags, and private note (stored only on device).  
-3. Weekly insight card on Home, computed from local check-in history.  
-4. Original multi-language greetings by time of day (en / vi / th / zh).  
-5. Journal history, stats, streaks, and achievements.
+1. Guided timed self-care sessions (breathing & grounding) — Care tab → open any guided exercise → Start.  
+2. Mood-aware care suggestions that change based on today’s check-in.  
+3. Daily check-in with mood, activity tags, and **tappable guided journal prompts** (stored only on device).  
+4. Weekly insight card + rotating reflection question on Home.  
+5. “On this day” memories from past years on the same calendar date.  
+6. Original multi-language greetings by time of day (en / vi / th / zh).  
+7. Journal history, stats, streaks, and achievements.
 
-No login is required. Please test: Onboarding → Home (weekly insight) → Check-in → Care → guided session → Stats.
+No login is required. Please test: Onboarding → Home (weekly insight + on this day if history exists) → Check-in (select mood → see prompt → tap to insert) → Care → guided session → Stats.
 
 ## Screenshot order (recommended)
 
-1. Home with greeting + weekly insight  
-2. Check-in mood selection  
-3. Check-in success  
-4. Guided care session (timer + step)  
-5. Care toolkit list  
-6. History / journal  
-7. Stats  
-8. Settings showing local data / privacy  
+1. Home with weekly insight + reflection question  
+2. Home with On this day (if available) or greeting hero  
+3. Check-in mood selection + guided prompt  
+4. Check-in with activity tags  
+5. Guided care session (timer + step)  
+6. Care toolkit (mood suggestions first)  
+7. History / journal  
+8. Stats + achievements  
 
 ## Version note
 
-Ship as a content update (e.g. 1.1.1+3) after this pack so reviewers open the new guided sessions and weekly insight.
+Ship as **1.1.3+5** (or higher) so reviewers open the enriched Home, tappable prompts, and On this day.

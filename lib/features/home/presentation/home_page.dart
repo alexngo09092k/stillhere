@@ -31,6 +31,7 @@ class _HomePageState extends State<HomePage> with WidgetsBindingObserver {
   int _streak = 0;
   int _totalDays = 0;
   WeeklyInsight? _weeklyInsight;
+  List<CheckIn> _onThisDay = [];
   int _navIndex = 0;
   final GlobalKey<HistoryPageState> _historyKey = GlobalKey<HistoryPageState>();
   final GlobalKey<StatsPageState> _statsKey = GlobalKey<StatsPageState>();
@@ -72,6 +73,7 @@ class _HomePageState extends State<HomePage> with WidgetsBindingObserver {
     ]);
     if (!mounted) return;
     final insight = await WeeklyInsight.compute();
+    final onThisDay = await CheckInService.instance.getOnThisDay();
     if (!mounted) return;
     setState(() {
       _greeting = results[0] as Greeting;
@@ -79,6 +81,7 @@ class _HomePageState extends State<HomePage> with WidgetsBindingObserver {
       _streak = results[2] as int;
       _totalDays = results[3] as int;
       _weeklyInsight = insight;
+      _onThisDay = onThisDay;
       _loading = false;
     });
   }
@@ -305,8 +308,109 @@ class _HomePageState extends State<HomePage> with WidgetsBindingObserver {
             ),
 
 
-          // Weekly insight (local, personalized — AppGallery 4.1)
+          // Weekly insight + reflection (local, personalized — AppGallery 4.1)
           if (!_loading && _weeklyInsight != null)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 14),
+              child: Container(
+                width: double.infinity,
+                padding: const EdgeInsets.fromLTRB(16, 14, 16, 16),
+                decoration: BoxDecoration(
+                  color: context.appSurf,
+                  borderRadius: BorderRadius.circular(18),
+                  border: Border.all(color: context.appBorder),
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Container(
+                          width: 36,
+                          height: 36,
+                          decoration: BoxDecoration(
+                            color: context.appBrand.withValues(alpha: 0.14),
+                            borderRadius: BorderRadius.circular(12),
+                          ),
+                          child: Icon(Icons.insights_rounded,
+                              size: 20, color: context.appBrandDeep),
+                        ),
+                        const SizedBox(width: 12),
+                        Expanded(
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                Localizations.localeOf(context).languageCode == 'vi'
+                                    ? 'Góc nhìn tuần này'
+                                    : Localizations.localeOf(context).languageCode == 'th'
+                                        ? 'มุมมองสัปดาห์นี้'
+                                        : Localizations.localeOf(context).languageCode == 'zh'
+                                            ? '本周小结'
+                                            : 'This week at a glance',
+                                style: TextStyle(
+                                  fontSize: 13,
+                                  fontWeight: FontWeight.w700,
+                                  color: context.appBrandDeep,
+                                ),
+                              ),
+                              const SizedBox(height: 4),
+                              Text(
+                                _weeklyInsight!.message(
+                                  Localizations.localeOf(context).languageCode,
+                                ),
+                                style: TextStyle(
+                                  fontSize: 14,
+                                  height: 1.4,
+                                  color: context.appInk,
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 12),
+                    Container(
+                      width: double.infinity,
+                      padding: const EdgeInsets.all(12),
+                      decoration: BoxDecoration(
+                        color: context.appBrand.withValues(alpha: 0.07),
+                        borderRadius: BorderRadius.circular(14),
+                        border: Border.all(
+                          color: context.appBrand.withValues(alpha: 0.15),
+                        ),
+                      ),
+                      child: Row(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Icon(Icons.auto_awesome_rounded,
+                              size: 16, color: context.appBrandDeep),
+                          const SizedBox(width: 8),
+                          Expanded(
+                            child: Text(
+                              _weeklyInsight!.reflectionPrompt(
+                                Localizations.localeOf(context).languageCode,
+                              ),
+                              style: TextStyle(
+                                fontSize: 13.5,
+                                height: 1.4,
+                                fontStyle: FontStyle.italic,
+                                color: context.appInk.withValues(alpha: 0.92),
+                              ),
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+
+          // On This Day — past memories on same month-day (content depth for 4.1)
+          if (!_loading && _onThisDay.isNotEmpty)
             Padding(
               padding: const EdgeInsets.only(bottom: 14),
               child: Container(
@@ -317,52 +421,101 @@ class _HomePageState extends State<HomePage> with WidgetsBindingObserver {
                   borderRadius: BorderRadius.circular(18),
                   border: Border.all(color: context.appBorder),
                 ),
-                child: Row(
+                child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Container(
-                      width: 36,
-                      height: 36,
-                      decoration: BoxDecoration(
-                        color: context.appBrand.withValues(alpha: 0.14),
-                        borderRadius: BorderRadius.circular(12),
-                      ),
-                      child: Icon(Icons.insights_rounded,
-                          size: 20, color: context.appBrandDeep),
-                    ),
-                    const SizedBox(width: 12),
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(
+                    Row(
+                      children: [
+                        Container(
+                          width: 36,
+                          height: 36,
+                          decoration: BoxDecoration(
+                            color: context.appBrand.withValues(alpha: 0.14),
+                            borderRadius: BorderRadius.circular(12),
+                          ),
+                          child: Icon(Icons.history_edu_rounded,
+                              size: 20, color: context.appBrandDeep),
+                        ),
+                        const SizedBox(width: 12),
+                        Expanded(
+                          child: Text(
                             Localizations.localeOf(context).languageCode == 'vi'
-                                ? 'Góc nhìn tuần này'
+                                ? 'Ngày này trước đây'
                                 : Localizations.localeOf(context).languageCode == 'th'
-                                    ? 'มุมมองสัปดาห์นี้'
+                                    ? 'วันนี้ในปีก่อน'
                                     : Localizations.localeOf(context).languageCode == 'zh'
-                                        ? '本周小结'
-                                        : 'This week at a glance',
+                                        ? '往年的今天'
+                                        : 'On this day',
                             style: TextStyle(
                               fontSize: 13,
                               fontWeight: FontWeight.w700,
                               color: context.appBrandDeep,
                             ),
                           ),
-                          const SizedBox(height: 4),
-                          Text(
-                            _weeklyInsight!.message(
-                              Localizations.localeOf(context).languageCode,
-                            ),
-                            style: TextStyle(
-                              fontSize: 14,
-                              height: 1.4,
-                              color: context.appInk,
-                            ),
-                          ),
-                        ],
-                      ),
+                        ),
+                      ],
                     ),
+                    const SizedBox(height: 10),
+                    ..._onThisDay.take(2).map((c) {
+                      final year = c.localDate.length >= 4
+                          ? c.localDate.substring(0, 4)
+                          : c.localDate;
+                      final note = (c.note ?? '').trim();
+                      return Padding(
+                        padding: const EdgeInsets.only(bottom: 8),
+                        child: Container(
+                          width: double.infinity,
+                          padding: const EdgeInsets.all(12),
+                          decoration: BoxDecoration(
+                            color: context.appBg,
+                            borderRadius: BorderRadius.circular(12),
+                            border: Border.all(color: context.appBorder),
+                          ),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Row(
+                                children: [
+                                  Icon(c.status.iconData,
+                                      size: 16, color: c.status.accentColor),
+                                  const SizedBox(width: 6),
+                                  Text(
+                                    year,
+                                    style: TextStyle(
+                                      fontSize: 12,
+                                      fontWeight: FontWeight.w600,
+                                      color: context.appMuted,
+                                    ),
+                                  ),
+                                  const SizedBox(width: 8),
+                                  Text(
+                                    c.status.label,
+                                    style: TextStyle(
+                                      fontSize: 12,
+                                      fontWeight: FontWeight.w600,
+                                      color: c.status.accentColor,
+                                    ),
+                                  ),
+                                ],
+                              ),
+                              if (note.isNotEmpty) ...[
+                                const SizedBox(height: 6),
+                                Text(
+                                  note.length > 120
+                                      ? '${note.substring(0, 120)}…'
+                                      : note,
+                                  style: TextStyle(
+                                    fontSize: 13.5,
+                                    height: 1.4,
+                                    color: context.appInk,
+                                  ),
+                                ),
+                              ],
+                            ],
+                          ),
+                        ),
+                      );
+                    }),
                   ],
                 ),
               ),

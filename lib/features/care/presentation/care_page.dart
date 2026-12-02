@@ -126,6 +126,25 @@ class CarePageState extends State<CarePage> {
                   ),
                   const SizedBox(height: 24),
 
+                  // Mood-aware suggestions first (stronger personalization for 4.1)
+                  _SectionTitle(
+                    title: s.suggestionsForTodayTitle,
+                    subtitle: _todayStatus == null
+                        ? s.suggestionsForTodaySubtitle
+                        : (lang == 'vi'
+                            ? 'Gợi ý theo cảm xúc bạn ghi hôm nay'
+                            : lang == 'th'
+                                ? 'คำแนะนำตามอารมณ์ที่คุณบันทึกวันนี้'
+                                : lang == 'zh'
+                                    ? '根据你今天记录的心情推荐'
+                                    : 'Matched to how you checked in today'),
+                  ),
+                  const SizedBox(height: 10),
+                  ...ideas.take(5).map(
+                    (e) => _IdeaCard(idea: e, lang: lang, accent: context.appBrand),
+                  ),
+                  const SizedBox(height: 20),
+
                   // Breathing & grounding section
                   _SectionTitle(
                     title: s.breathingGroundingTitle,
@@ -136,17 +155,6 @@ class CarePageState extends State<CarePage> {
                     (e) => _IdeaCard(idea: e, lang: lang, accent: context.appBrand),
                   ),
                   ...SelfCareContent.grounding.map(
-                    (e) => _IdeaCard(idea: e, lang: lang, accent: context.appBrand),
-                  ),
-                  const SizedBox(height: 20),
-
-                  // Suggested for today
-                  _SectionTitle(
-                    title: s.suggestionsForTodayTitle,
-                    subtitle: s.suggestionsForTodaySubtitle,
-                  ),
-                  const SizedBox(height: 10),
-                  ...ideas.take(5).map(
                     (e) => _IdeaCard(idea: e, lang: lang, accent: context.appBrand),
                   ),
                   const SizedBox(height: 24),

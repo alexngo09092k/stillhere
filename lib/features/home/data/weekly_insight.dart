@@ -1,7 +1,7 @@
 import 'package:still_here/features/checkin/data/checkin_service.dart';
 import 'package:still_here/shared/models/check_in.dart';
 
-/// Local-only weekly summary for Home (personalized, no network).
+/// Local-only weekly summary + reflection for Home (personalized, no network).
 class WeeklyInsight {
   final int daysCheckedIn;
   final int daysInWindow;
@@ -105,6 +105,54 @@ class WeeklyInsight {
       return [head, moodBit, streakBit].where((e) => e.isNotEmpty).join(' ');
     }
     return [head, moodBit].where((e) => e.isNotEmpty).join(' ');
+  }
+
+  /// Weekly reflection question — rotates by week number for variety.
+  String reflectionPrompt(String lang) {
+    final week = DateTime.now().difference(DateTime(DateTime.now().year)).inDays ~/ 7;
+    final prompts = <List<String>>[
+      [
+        'What did you make space for this week?',
+        'Tuần này bạn đã dành khoảng trống cho điều gì?',
+        'สัปดาห์นี้คุณเว้นที่ว่างให้สิ่งใด?',
+        '这周你为自己留出了什么空间？',
+      ],
+      [
+        'Which small moment is worth carrying into next week?',
+        'Khoảnh khắc nhỏ nào đáng mang sang tuần sau?',
+        'ช่วงเล็ก ๆ ไหนที่อยากพาไปสัปดาห์หน้า?',
+        '哪个小瞬间值得带进下一周？',
+      ],
+      [
+        'How did you care for yourself when things felt heavy?',
+        'Bạn đã chăm sóc bản thân thế nào khi mọi thứ nặng nề?',
+        'เมื่อรู้สึกหนัก คุณดูแลตัวเองอย่างไร?',
+        '当事情沉重时，你如何照顾自己？',
+      ],
+      [
+        'What are you gently proud of from these days?',
+        'Bạn nhẹ nhàng tự hào về điều gì trong những ngày vừa rồi?',
+        'ช่วงที่ผ่านมา อะไรที่คุณภูมิใจเบา ๆ?',
+        '这些天里，有什么让你温柔地感到骄傲？',
+      ],
+      [
+        'What would “enough” look like next week?',
+        '“Đủ rồi” ở tuần tới sẽ trông như thế nào với bạn?',
+        '“พอแล้ว” ในสัปดาห์หน้าจะหน้าตาเป็นอย่างไร?',
+        '下周怎样才算“够了”？',
+      ],
+    ];
+    final p = prompts[week.abs() % prompts.length];
+    switch (lang) {
+      case 'vi':
+        return p[1];
+      case 'th':
+        return p[2];
+      case 'zh':
+        return p[3];
+      default:
+        return p[0];
+    }
   }
 
   static String _t(

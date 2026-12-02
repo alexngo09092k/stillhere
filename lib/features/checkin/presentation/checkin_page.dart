@@ -201,38 +201,85 @@ class _CheckInPageState extends State<CheckInPage> {
                   const SizedBox(height: 8),
                   AnimatedSwitcher(
                     duration: AppDimensions.normal,
-                    child: Container(
+                    child: Material(
                       key: ValueKey(prompt),
-                      width: double.infinity,
-                      padding: const EdgeInsets.all(14),
-                      decoration: BoxDecoration(
-                        color: context.appBrand.withValues(alpha: 0.08),
+                      color: Colors.transparent,
+                      child: InkWell(
                         borderRadius:
                             BorderRadius.circular(AppDimensions.radiusMd),
-                        border: Border.all(
-                          color: context.appBrand.withValues(alpha: 0.18),
-                        ),
-                      ),
-                      child: Row(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Icon(
-                            Icons.auto_awesome_rounded,
-                            size: 18,
-                            color: context.appBrandDeep,
-                          ),
-                          const SizedBox(width: 10),
-                          Expanded(
-                            child: Text(
-                              prompt,
-                              style: TextStyle(
-                                fontSize: 14,
-                                height: 1.45,
-                                color: context.appInk.withValues(alpha: 0.9),
-                              ),
+                        onTap: () {
+                          HapticFeedback.selectionClick();
+                          final current = _noteController.text.trim();
+                          if (current.contains(prompt)) return;
+                          final next = current.isEmpty
+                              ? prompt
+                              : '$current\n\n$prompt';
+                          if (next.length > _noteMax) return;
+                          _noteController.text = next;
+                          _noteController.selection = TextSelection.collapsed(
+                            offset: _noteController.text.length,
+                          );
+                          setState(() {});
+                        },
+                        child: Container(
+                          width: double.infinity,
+                          padding: const EdgeInsets.all(14),
+                          decoration: BoxDecoration(
+                            color: context.appBrand.withValues(alpha: 0.08),
+                            borderRadius:
+                                BorderRadius.circular(AppDimensions.radiusMd),
+                            border: Border.all(
+                              color: context.appBrand.withValues(alpha: 0.18),
                             ),
                           ),
-                        ],
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Row(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  Icon(
+                                    Icons.auto_awesome_rounded,
+                                    size: 18,
+                                    color: context.appBrandDeep,
+                                  ),
+                                  const SizedBox(width: 10),
+                                  Expanded(
+                                    child: Text(
+                                      prompt,
+                                      style: TextStyle(
+                                        fontSize: 14,
+                                        height: 1.45,
+                                        color: context.appInk
+                                            .withValues(alpha: 0.9),
+                                      ),
+                                    ),
+                                  ),
+                                ],
+                              ),
+                              const SizedBox(height: 8),
+                              Text(
+                                Localizations.localeOf(context).languageCode ==
+                                        'vi'
+                                    ? 'Chạm để chèn vào ghi chú'
+                                    : Localizations.localeOf(context)
+                                                .languageCode ==
+                                            'th'
+                                        ? 'แตะเพื่อใส่ในบันทึก'
+                                        : Localizations.localeOf(context)
+                                                    .languageCode ==
+                                                'zh'
+                                            ? '点按以插入笔记'
+                                            : 'Tap to add to your note',
+                                style: TextStyle(
+                                  fontSize: 12,
+                                  fontWeight: FontWeight.w600,
+                                  color: context.appBrandDeep,
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
                       ),
                     ),
                   ),
