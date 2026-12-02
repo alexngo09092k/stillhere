@@ -36,6 +36,17 @@ class _PremiumPageState extends State<PremiumPage> {
     if (mounted) setState(() {});
   }
 
+  /// Readable IAP error (avoid "Instance of ErrorDescription").
+  String _formatIapError(Object e) {
+    var s = e.toString().trim();
+    if (s.startsWith('Exception: ')) s = s.substring(10).trim();
+    if (s.startsWith('Error: ')) s = s.substring(6).trim();
+    if (s.startsWith("Instance of '") || s.startsWith('Instance of "')) {
+      s = 'Purchase failed. Check logcat for HUAWEI IAP purchase result code.';
+    }
+    return s;
+  }
+
   Future<void> _purchase(IAPProduct product) async {
     setState(() {
       _loading = true;
@@ -55,8 +66,12 @@ class _PremiumPageState extends State<PremiumPage> {
       } else {
         setState(() => _error = S.of(context).purchaseIncomplete);
       }
-    } catch (e) {
-      if (mounted) setState(() => _error = S.of(context).purchaseFailed('$e'));
+    } catch (e, st) {
+      debugPrint('[Premium] purchase error: $e');
+      debugPrint('[Premium] $st');
+      if (mounted) {
+        setState(() => _error = S.of(context).purchaseFailed(_formatIapError(e)));
+      }
     } finally {
       if (mounted) setState(() => _loading = false);
     }
@@ -80,8 +95,12 @@ class _PremiumPageState extends State<PremiumPage> {
         ),
       );
       if (ok) Navigator.of(context).maybePop();
-    } catch (e) {
-      if (mounted) setState(() => _error = S.of(context).restoreFailed('$e'));
+    } catch (e, st) {
+      debugPrint('[Premium] restore error: $e');
+      debugPrint('[Premium] $st');
+      if (mounted) {
+        setState(() => _error = S.of(context).restoreFailed(_formatIapError(e)));
+      }
     } finally {
       if (mounted) setState(() => _restoring = false);
     }
